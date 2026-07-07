@@ -1,0 +1,6 @@
+E:\практика\Тестирование\Autorization\ValidatorsLib\bin\Debug\ValidatorsLib.dll
+E:\практика\Тестирование\Autorization\ValidatorsLib\bin\Debug\ValidatorsLib.pdb
+E:\практика\Тестирование\Autorization\ValidatorsLib\obj\Debug\ValidatorsLib.csproj.AssemblyReference.cache
+E:\практика\Тестирование\Autorization\ValidatorsLib\obj\Debug\ValidatorsLib.csproj.CoreCompileInputs.cache
+E:\практика\Тестирование\Autorization\ValidatorsLib\obj\Debug\ValidatorsLib.dll
+E:\практика\Тестирование\Autorization\ValidatorsLib\obj\Debug\ValidatorsLib.pdb

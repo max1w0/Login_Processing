@@ -1,0 +1,82 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0422\u0435\u0441\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\Autorization\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0CCADD76-BC0B-463B-8B8F-A39769B31748}|Autorization\\Autorization.csproj|e:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0442\u0435\u0441\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\autorization\\autorization\\views\\mainwnd.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0CCADD76-BC0B-463B-8B8F-A39769B31748}|Autorization\\Autorization.csproj|solutionrelative:autorization\\views\\mainwnd.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CCADD76-BC0B-463B-8B8F-A39769B31748}|Autorization\\Autorization.csproj|E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0422\u0435\u0441\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\Autorization\\autorization\\views\\mainwnd.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CCADD76-BC0B-463B-8B8F-A39769B31748}|Autorization\\Autorization.csproj|solutionrelative:autorization\\views\\mainwnd.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CCADD76-BC0B-463B-8B8F-A39769B31748}|Autorization\\Autorization.csproj|E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0422\u0435\u0441\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\Autorization\\autorization\\viewmodels\\registrationviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CCADD76-BC0B-463B-8B8F-A39769B31748}|Autorization\\Autorization.csproj|solutionrelative:autorization\\viewmodels\\registrationviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWnd.xaml.cs",
+              "DocumentMoniker": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0422\u0435\u0441\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\Autorization\\Autorization\\Views\\MainWnd.xaml.cs",
+              "RelativeDocumentMoniker": "Autorization\\Views\\MainWnd.xaml.cs",
+              "ToolTip": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0422\u0435\u0441\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\Autorization\\Autorization\\Views\\MainWnd.xaml.cs",
+              "RelativeToolTip": "Autorization\\Views\\MainWnd.xaml.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABAAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T19:08:13.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWnd.xaml",
+              "DocumentMoniker": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0422\u0435\u0441\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\Autorization\\Autorization\\Views\\MainWnd.xaml",
+              "RelativeDocumentMoniker": "Autorization\\Views\\MainWnd.xaml",
+              "ToolTip": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0422\u0435\u0441\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\Autorization\\Autorization\\Views\\MainWnd.xaml",
+              "RelativeToolTip": "Autorization\\Views\\MainWnd.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-18T18:46:54.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RegistrationViewModel.cs",
+              "DocumentMoniker": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0422\u0435\u0441\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\Autorization\\Autorization\\ViewModels\\RegistrationViewModel.cs",
+              "RelativeDocumentMoniker": "Autorization\\ViewModels\\RegistrationViewModel.cs",
+              "ToolTip": "E:\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0422\u0435\u0441\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\Autorization\\Autorization\\ViewModels\\RegistrationViewModel.cs",
+              "RelativeToolTip": "Autorization\\ViewModels\\RegistrationViewModel.cs",
+              "ViewState": "AQIAAEUAAAAAAAAAAAAIwFsAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T19:50:15.748Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
